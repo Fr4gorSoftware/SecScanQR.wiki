@@ -33,5 +33,6 @@ License
 GNU Public License v3
 
 # Screenshots
-![Screenshot 1](https://raw.githubusercontent.com/t-dankworth/SecScanQR/master/pictures/2017_08_16_12_47_23.png)
-![Screenshot 2](https://raw.githubusercontent.com/t-dankworth/SecScanQR/master/pictures/2017_08_16_12_47_56.png)
+![Screenshot 1](https://raw.githubusercontent.com/Fr4gorSoftware/SecScanQR/master/pictures/SecScanQR%20Main.png)
+![Screenshot 2](https://raw.githubusercontent.com/Fr4gorSoftware/SecScanQR/master/pictures/SecScanQR%20Generator.png)
+![Screenshot 3](https://raw.githubusercontent.com/Fr4gorSoftware/SecScanQR/master/pictures/SecScanQR%20History.png)
