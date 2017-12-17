@@ -1,4 +1,7 @@
 # Releases
+## 1.1.2
+* Show scanned format
+* Different Generators for QR and BARCODE
 ## 1.1.1
 * Generator supports now more formats
 * French translation
