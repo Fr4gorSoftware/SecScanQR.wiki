@@ -1,4 +1,8 @@
 # Releases
+## 1.1.3
+* Updated Gradle Version
+## 1.1.3
+* Fixed syntax bug
 ## 1.1.2
 * Show scanned format
 * Different Generators for QR and BARCODE
