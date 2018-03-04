@@ -1,5 +1,5 @@
 # Releases
-## 1.1.3
+## 1.1.4
 * Updated Gradle Version
 ## 1.1.3
 * Fixed syntax bug
