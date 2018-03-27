@@ -1,4 +1,11 @@
 # Releases
+## 1.1.5
+* New logo
+* Save generated QR-Code etc.
+* Show generated QR-Code in popup
+* Fixed Bug: Back button in settings
+* Fixed Bug: Reset function
+* Fixed Bug: Hide keyboard after QR-Code was generated
 ## 1.1.4
 * Updated Gradle Version
 ## 1.1.3
