@@ -1,4 +1,9 @@
 # Releases
+## 1.1.6
+* Delete history
+* Deactivate history
+* Spanish translation
+* Fixed: Crash in history activity
 ## 1.1.5
 * New logo
 * Save generated QR-Code etc.
