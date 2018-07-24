@@ -3,7 +3,7 @@
 * Delete history
 * Deactivate history
 * Spanish translation
-* Fixed: Crash in history activity
+* Fixed Bug: Crash in history activity
 ## 1.1.5
 * New logo
 * Save generated QR-Code etc.
