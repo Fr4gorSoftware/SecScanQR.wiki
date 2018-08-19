@@ -1,4 +1,12 @@
 # Releases
+## 1.1.7
+* Switch camera in settings
+* Share function in history
+* Change search engine
+* Alpha Version of dark theme
+* Using new build tools to support CM11
+* Fixed Bug: Format gets deleted when screen will be rotated in main screen
+
 ## 1.1.6
 * Delete history
 * Deactivate history
