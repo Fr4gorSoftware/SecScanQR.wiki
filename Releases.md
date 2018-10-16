@@ -1,4 +1,11 @@
 # Releases
+
+## 1.1.8
+* Camera rotation
+* Translations for about
+* Russian and Italian translation
+* Using new build tools
+
 ## 1.1.7
 * Switch camera in settings
 * Share function in history
