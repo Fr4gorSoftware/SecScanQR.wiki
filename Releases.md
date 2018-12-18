@@ -1,4 +1,7 @@
 # Releases
+## 1.1.9
+* Added Portuguese and Chinese translation
+* Fixed: Display bug for specific ROMS in QR-Code Generator 
 
 ## 1.1.8
 * Camera rotation
