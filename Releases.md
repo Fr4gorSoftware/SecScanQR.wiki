@@ -1,4 +1,13 @@
 # Releases
+## 1.2.0
+* [New] Search engine: Startpage
+* [New] Added "are you sure" dialog before deleting history
+* [New] Round launcher icons
+* [Security] Prevent OS to take screenshots
+* [Permissions] "WRITE EXTERNAL STORAGE" Permission now only needed when you want to save the generated QR-Code
+* [Update] Italian translation
+* Code cleanup
+
 ## 1.1.9
 * Added Portuguese and Chinese translation
 * Fixed: Display bug for specific ROMS in QR-Code Generator 
