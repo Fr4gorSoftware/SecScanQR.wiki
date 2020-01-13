@@ -15,8 +15,6 @@ The QR-Code Scanner/Generator that cares about your privacy, based on [XZing Lib
   - Generate QR-Codes, Barcodes and many more formats
   - History
   
-### Upcoming Features
-[List of upcoming Features](https://github.com/Fr4gorSoftware/SecScanQR/wiki/Upcoming-Features)
 
 ### Needed Permissions
   - CAMERA ACCESS
